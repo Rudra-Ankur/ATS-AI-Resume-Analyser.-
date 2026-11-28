@@ -1,4 +1,7 @@
 # AI Resume Analyser
+IT IS NOW LIVE : https://9h3xxt4rkltpv8kmdenjsz.streamlit.app/
+GO CHECK IT OUT.
+
 
 Parses PDF/DOCX resumes, scores ATS-readiness with an explainable rubric, matches against a job
 description (TF-IDF cosine + skill overlap), and stores history in MySQL. Built with Python, Streamlit, MySQL.
